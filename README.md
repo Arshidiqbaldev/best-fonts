@@ -4,7 +4,7 @@
 ![Maintained](https://img.shields.io/badge/Maintained-Yes-brightgreen)
 
 
-# The Best Font Collection
+# Best Font Collection
 
 A curated collection of high-quality fonts for designers and developers.
 
